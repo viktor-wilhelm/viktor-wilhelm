@@ -35,6 +35,7 @@ My goal is to contribute to real-world projects, deliver reliable solutions, and
 <div align="center">
 
 **Portfolio**: [portfolio.wilhelm-global.com](https://portfolio.wilhelm-global.com)
+
 **Contact**: viktor@wilhelm-global.com
 
 </div><br />
